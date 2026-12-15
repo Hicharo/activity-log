@@ -1,6 +1,5 @@
 # Daily Log
 
-- **2026-10-12** - First, solve the problem. Then, write the code. - John Johnson
 - **2026-10-13** - Debugging is twice as hard as writing the code. - Kernighan
 - **2026-10-14** - Code is like humor. When you have to explain it, it's bad. - Cory House
 - **2026-10-15** - Premature optimization is the root of all evil. - Knuth
@@ -60,3 +59,4 @@
 - **2026-12-11** - Make it work, make it right, make it fast. - Kent Beck
 - **2026-12-12** - Simplicity is prerequisite for reliability. - Dijkstra
 - **2026-12-13** - Programs must be written for people to read. - Abelson & Sussman
+- **2026-12-15** - First, solve the problem. Then, write the code. - John Johnson
