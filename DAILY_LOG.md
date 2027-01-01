@@ -1,6 +1,5 @@
 # Daily Log
 
-- **2026-10-29** - Debugging is twice as hard as writing the code. - Kernighan
 - **2026-10-30** - Code is like humor. When you have to explain it, it's bad. - Cory House
 - **2026-10-31** - Premature optimization is the root of all evil. - Knuth
 - **2026-11-01** - Make it work, make it right, make it fast. - Kent Beck
@@ -60,3 +59,4 @@
 - **2026-12-29** - Programs must be written for people to read. - Abelson & Sussman
 - **2026-12-30** - Talk is cheap. Show me the code. - Linus Torvalds
 - **2026-12-31** - First, solve the problem. Then, write the code. - John Johnson
+- **2027-01-01** - Debugging is twice as hard as writing the code. - Kernighan
